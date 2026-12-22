@@ -85,7 +85,7 @@ footer{text-align:center;padding:30px;color:#888;border-top:1px solid #333}
   <div class="tag">MEET THE FOUNDER</div>
   <h2>The People Behind <span>The Vision</span></h2>
   <div class="card" style="text-align:center">
-    <h3>Sanjana Nishad</h3>
+    
     <p>Runway Model<br>Founder of Kansi Fashion Of Designer</p>
   </div>
 </section>
